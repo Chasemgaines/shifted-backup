@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shifted Offroad</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #0b0b0b;
+  font-family: 'Oswald', sans-serif;
+}
+
+/* HEADER CONTAINER */
+.header {
+  background: #000;
+  border-bottom: 1px solid #222;
+}
+
+.header-inner {
+  max-width: 1400px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 20px 30px 10px;
+}
+
+/* LOGO */
+.logo img {
+  height: 70px;
+}
+
+.logo { justify-self: center; }
+
+/* NAV MENUS */
+.nav-left, .nav-right {
+  display: flex;
+  gap: 26px;
+}
+
+.nav-left { justify-content: flex-start; }
+.nav-right { justify-content: flex-end; }
+
+.nav-item {
+  color: #c94b4b;
+  text-decoration: none;
+  font-size: 16px;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+.nav-item:hover { color: #ffffff; }
+
+/* BOTTOM LINE NAV BAR */
+.nav-bottom {
+  display: flex;
+  justify-content: center;
+  gap: 34px;
+  padding: 12px 0 18px;
+  border-top: 1px solid #111;
+}
+
+/* CART ICON */
+.cart {
+  position: absolute;
+  right: 40px;
+  top: 35px;
+}
+
+.cart img {
+  height: 42px;
+  transition: opacity 0.25s ease;
+}
+
+.cart img.hover { display: none; }
+
+.cart:hover img.normal { display: none; }
+.cart:hover img.hover { display: inline; }
+
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-inner">
+
+    <nav class="nav-left">
+      <a class="nav-item" href="/exterior">Exterior</a>
+      <a class="nav-item" href="/interior">Interior</a>
+      <a class="nav-item" href="/lighting">Lighting</a>
+      <a class="nav-item" href="/audio">Audio</a>
+    </nav>
+
+    <div class="logo">
+      <img src="logo.png" alt="Shifted Logo" />
+    </div>
+
+    <nav class="nav-right">
+      <a class="nav-item" href="/performance">Performance</a>
+      <a class="nav-item" href="/tools">Tools</a>
+      <a class="nav-item" href="/maintenance">Maintenance</a>
+      <a class="nav-item" href="/suspension">Suspension</a>
+    </nav>
+
+  </div>
+
+  <div class="nav-bottom">
+    <a class="nav-item" href="/exterior">Exterior</a>
+    <a class="nav-item" href="/interior">Interior</a>
+    <a class="nav-item" href="/lighting">Lighting</a>
+    <a class="nav-item" href="/audio">Audio</a>
+    <a class="nav-item" href="/performance">Performance</a>
+    <a class="nav-item" href="/tools">Tools</a>
+    <a class="nav-item" href="/maintenance">Maintenance</a>
+    <a class="nav-item" href="/suspension">Suspension</a>
+  </div>
+
+  <div class="cart">
+    <img src="cart-closed.png" class="normal" />
+    <img src="cart-open.png" class="hover" />
+  </div>
+
+</header>
+
+</body>
+</html>

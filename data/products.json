@@ -1,0 +1,20 @@
+[
+  {
+    "id": "p1",
+    "title": "Alloy Wheel — 17\"",
+    "description": "Fits many car models. Lightweight alloy.",
+    "price": 129.99,
+    "image": "/assets/products/product-1.jpeg",
+    "supplier_sku": "SUP-AW-17",
+    "categories": ["tools"]
+  },
+  {
+    "id": "p2",
+    "title": "Brake Pads — Semi-Metallic",
+    "description": "High-performance brake pads for trucks.",
+    "price": 49.95,
+    "image": "/assets/products/product-2.jpeg",
+    "supplier_sku": "SUP-BP-01",
+    "categories": ["tools"]
+  }
+]
